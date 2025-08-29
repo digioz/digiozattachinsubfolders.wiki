@@ -1,3 +1,3 @@
 Welcome to the digiozattachinsubfolders wiki!
 
-1. [text](https://github.com/digioz/digiozattachinsubfolders/wiki/Developer-Documentation)
+1. [Developer Documentation](https://github.com/digioz/digiozattachinsubfolders/wiki/Developer-Documentation)
